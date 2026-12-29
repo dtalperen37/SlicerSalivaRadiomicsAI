@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and any associated peer-reviewed publication when available."
+title: "SalivaRadiomics AI"
+type: software
+authors:
+  - family-names: Tekin
+    given-names: Alperen
+    affiliation: Istanbul Medeniyet University
+repository-code: "https://github.com/dtalperen37/SlicerSalivaRadiomicsAI"
+license: MIT
